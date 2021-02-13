@@ -21,7 +21,7 @@ Run the following command in your terminal (you'll need sudo).
 sudo apt install python3 git
 ```
 
-## Clonning and setting up **polaroid**
+## Clonning and Setting Up **Polaroid**
 - Open a terminal window and use the following command to pull the repository into your local computer
 ```bash
 git clone https://github.com/TheLastBilly/SOEN341
@@ -31,7 +31,7 @@ cd SOEN341
 ```bash
 python -m pip install -r requirements.txt
 ```
-- Test your setup by launching **polaroid** from the **polaroid/** folder
+- Test your setup by launching **Polaroid** from the **polaroid/** folder
 ```bash
 cd polaroid/
 python manage.py migrate
