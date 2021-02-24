@@ -2,11 +2,10 @@
 ### Attendees 
 Jose Monegro, Benjamin Grant, Nathan McDonald-Fortier, Hamna Akhter, Randhall-Mitchell Charles
 ### Agenda
-* Demo by Daniel on frontend progress. Further instruction on how Django works and best practices by Jose.
+* Django crash course by Jose.
 ### Notes
 * Jose teaching us more about Django.
-* Daniel created frontend.
-* Daniel worked on linking frontend with backend and showed us the progress.
+* Learning how to implement a website with Django.
 
 ### Action Items
 * Finish Jose's demo on Django next meeting.
