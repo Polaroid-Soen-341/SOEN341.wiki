@@ -1,6 +1,6 @@
 ## 17 MARCH 2021 / 6:00 PM - 9:30 PM / DISCORD VOICE CHANNEL
 ### Attendees 
-Benjamin Grant, Nathan McDonald-Fortier, Hamna Akhter, Randhall-Mitchell Charles, Daniel Macicasan
+Jose Monegro, Benjamin Grant, Nathan McDonald-Fortier, Hamna Akhter, Randhall-Mitchell Charles, Daniel Macicasan
 ### Agenda
 * Get help from Jose for backend features
 ### Notes
