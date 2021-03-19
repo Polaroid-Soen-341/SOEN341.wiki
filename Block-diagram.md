@@ -1,1 +1,1 @@
-![Block Diagram](https://ibb.co/m6W0mF0)
+<a href="https://ibb.co/m6W0mF0"><img src="https://i.ibb.co/72mQHNQ/block-diagram.png" alt="block-diagram" border="0"></a>
