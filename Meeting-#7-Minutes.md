@@ -8,6 +8,11 @@ Benjamin Grant, Nathan McDonald-Fortier, Hamna Akhter, Randhall-Mitchell Charles
 * Fixing dependencies bug which prevented Nathan and Hamna from logging in on the frontend. Issue #43. 
 * Ben, Hamna and Randhall made progress on each of the three features. Need Jose to help make sure the features are working, and need Daniel to help connect to frontend.
 
+
+Proposed additions for sprint 4
+* We will add the 'like' feature to posts and comments
+* we will make a simple feed system where you can see the most recent post of everyone you follow.
+
 ### Action Items
 * Meeting with Jose and Daniel to finish implementing 3 core features.
 * Reminder: every member should create a Travis account and link it to their GitHub to see the testing.
