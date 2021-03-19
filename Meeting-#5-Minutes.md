@@ -1,10 +1,8 @@
 ## 23 FEBRUARY 2021 / 7:00 PM - 8:15 PM / DISCORD VOICE CHANNEL
 ### Attendees 
-Jose Monegro, Benjamin Grant, Nathan McDonald-Fortier, Hamna Akhter, Randhall-Mitchell Charles
+Jose Monegro, Benjamin Grant, Nathan McDonald-Fortier, Hamna Akhter, Randhall-Mitchell Charles, Daniel Macicasan
 ### Agenda
 * Demo by Daniel on progress. Divide remaining tasks.
-### Notes
-* 
 
 ### Action Items
 * Ben will work on creating users using Django rest framework. 
