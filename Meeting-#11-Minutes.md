@@ -11,6 +11,8 @@ Jose Monegro, Benjamin Grant, Nathan McDonald-Fortier, Hamna Akhter, Randhall-Mi
 * Randhall has been assigned to chose and implement a coding style. 
 * Jose and Nathan started the testing with Travis CI. Jose got it working. Nathan will now create all the test cases. 
 * A few bugs in the features, Daniel will fix them.
+* Hamna cleaned up the branches. A little more cleanup will be required after the last changes are implemented by Daniel.
+* Before sprint 4 deadline: cleanup branches, and close all issues (once they are complete).
 
 ### Next Meeting Agenda
 Wednesday April 14th, 2021.
