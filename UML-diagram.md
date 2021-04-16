@@ -1,0 +1,1 @@
+![uml-diagram](https://github.com/Polaroid-Soen-341/SOEN341/blob/wiki-images/wiki_images/Capture.PNG)
