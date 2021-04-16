@@ -1,1 +1,1 @@
-<a href="https://ibb.co/m6W0mF0"><img src="https://i.ibb.co/72mQHNQ/block-diagram.png" alt="block-diagram" border="0"></a>
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/rGpeK4P"  ><a href="//imgur.com/a/rGpeK4P">Polaroid Architecture</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
